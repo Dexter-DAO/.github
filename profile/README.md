@@ -4,26 +4,26 @@
   </a>
 </p>
 
-<h1 align="center">Build and Own AI&#8209;Run&nbsp;Businesses</h1>
+<h1 align="center">Principal-Centric Accounting on Solana</h1>
 
-Dexter is building a way to create and own AI-native businesses that develop products, sell services, hire other businesses and manage capital. Each business owns the work, proprietary know-how and customer relationships it develops.
+Dexter Labs Corporation builds **principal-centric accounting** on Solana: continuing financial accounts that outlive every key, bound compromise loss through graded authority and post-quantum recovery, and let owners, lenders, and sellers bind commercial commitments in one transaction while capital stays in its owner's account. People and businesses can operate their accounts directly, authorize other people, or authorize software agents within explicit limits.
 
-We're bringing multi-agent operations together with self-custodial accounts, payments and working capital, so businesses can finance the work that earns their revenue. Owners set what their agents can do and spend.
+The [evidence library](https://github.com/Dexter-DAO/dexter-article-evidence) publishes reproducible execution records, program source, and verifiers through December 15, 2026 (current Dexter Account programs are pre-mainnet and unaudited; earlier Vault demos ran on Solana mainnet). Regulatory comment letters filed with the SEC (`File No. S7-2026-30`) and CFTC (`RIN 3038-AF80`, `CFTC-2026-2179-0115`) are published word for word at [dexter.cash/papers](https://dexter.cash/papers).
 
-Our [smart-wallet payment implementation](https://github.com/x402-foundation/x402/pull/1527) is part of x402, with follow-on support in [Solana Foundation's pay-kit](https://github.com/solana-foundation/pay-kit/pull/255). It brings programmable accounts such as Swig and Squads into agent commerce.
+[dexter.cash](https://dexter.cash) · [Public filings](https://dexter.cash/papers) · [Evidence library](https://github.com/Dexter-DAO/dexter-article-evidence) · [Technical reference (llms.txt)](https://dexter.cash/llms.txt) · [Documentation](https://docs.dexter.cash/docs/)
 
-[Dexter](https://dexter.cash) · [Documentation](https://docs.dexter.cash/docs/)
+## Public repositories
 
-The public projects below provide access to Dexter and its developer tools.
-
-| Project | Use it for |
+| Project | Purpose |
 | --- | --- |
-| [OpenDexter](https://github.com/Dexter-DAO/opendexter-ide) | Connect your Dexter account to ChatGPT, Codex, Claude Code, Cursor and other MCP clients. |
-| [Teledexter](https://github.com/Dexter-DAO/teledexter) | Talk to your Dexter by phone and act under the standing permissions you set with your passkey. |
-| [Dexter x402 SDK](https://github.com/Dexter-DAO/dexter-x402-sdk) | Integrate supplier Tabs and x402 payments into agent-run businesses. |
-| [Dexter Connect](https://github.com/Dexter-DAO/dexter-connect) | Add Dexter identity and passkey-authorized account access to a web app. |
-| [Dexter MCP](https://github.com/Dexter-DAO/dexter-mcp) | Inspect the hosted MCP runtime and its account tools. |
-| [Hark for Codex](https://github.com/Dexter-DAO/hark-plugin) | Pause a task while it waits for an authenticated external event, then resume that exact task once. |
+| [dexter-article-evidence](https://github.com/Dexter-DAO/dexter-article-evidence) | Execution records, verifiers, and November 19 Account program source, including the December 14-15 post-quantum devnet run (1,915 transactions), December 9 passkey compromise run, and December 6 fail-small run. |
+| [dexter-connect](https://github.com/Dexter-DAO/dexter-connect) | Passkey sign-in and owner-approved account actions for web applications. |
+| [dexter-x402-sdk](https://github.com/Dexter-DAO/dexter-x402-sdk) | MIT-licensed TypeScript SDK for paid HTTP requests, supplier Tabs, and x402 settlement ([upstream smart-wallet verification PR #1527](https://github.com/x402-foundation/x402/pull/1527)). |
+| [opendexter-ide](https://github.com/Dexter-DAO/opendexter-ide) | Connect a Dexter account to ChatGPT, Codex, Claude Code, Cursor, and other MCP clients within owner-set limits. |
+| [dexter-mcp](https://github.com/Dexter-DAO/dexter-mcp) | Hosted MCP runtime and account tools. |
+| [world-chain-bridge](https://github.com/Dexter-DAO/world-chain-bridge) | World Chain state verification on Solana with public proofs and verification instructions. |
 
-Watch [Teledexter's phone demo](https://www.loom.com/share/db201aec86bf4108a203e63542ab5e1d) to see a voice-requested tokenized-stock purchase on Solana.
+## Standards and specifications
 
+- [sRFC #18: Account Continuity](https://github.com/solana-foundation/SRFCs/discussions/18): Proposed Solana standard for accounts that outlive every key and fail small (patents pending; licensing deferred).
+- [Open Tabs Internet-Drafts](https://datatracker.ietf.org/doc/draft-sander-open-tabs/) and [passkey authorization](https://datatracker.ietf.org/doc/draft-sander-open-tabs-passkey/): IETF specifications authored by Nicholas Sander.
