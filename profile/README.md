@@ -36,6 +36,7 @@ Dexter Labs Corporation builds this on Solana and calls the architecture princip
 | Repository | Contents |
 | --- | --- |
 | [dexter-article-evidence](https://github.com/Dexter-DAO/dexter-article-evidence) | Execution records, verifiers and the November 19 Account program source. |
+| [dexter-stress-test](https://github.com/Dexter-DAO/dexter-stress-test) | The AI Balance Sheet: interactive 3D stress test of 2026-2032 AI infrastructure credit contagion ([stress.dexter.cash](https://stress.dexter.cash)), calibrated to 60 documents across 51 SEC filings. |
 | [dexter-connect](https://github.com/Dexter-DAO/dexter-connect) | Passkey sign-in and owner-approved actions for web apps that use a Dexter Account. |
 | [dexter-x402-sdk](https://github.com/Dexter-DAO/dexter-x402-sdk) | MIT-licensed TypeScript SDK for x402 payments, seller middleware and supplier Tabs. |
 | [opendexter-ide](https://github.com/Dexter-DAO/opendexter-ide) | OpenDexter plugins and CLI for ChatGPT, Codex, Claude Code, Cursor and other MCP clients, within limits the owner sets. |
